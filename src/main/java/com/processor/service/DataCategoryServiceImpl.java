@@ -7,9 +7,9 @@ import java.util.*;
 @Service
 public class DataCategoryServiceImpl implements DataCategoryService {
 
-    private static final String DEFAULT_USER_ID = "john_doe_17091999";
-    private static final String DEFAULT_EMAIL = "john@xyz.com";
-    private static final String DEFAULT_ROLL_NUMBER = "ABCD123";
+    private static final String DEFAULT_USER_ID = "aadi_dayal_2310990256";
+    private static final String DEFAULT_EMAIL = "aadi0256.be23@chitkara.edu.in";
+    private static final String DEFAULT_ROLL_NUMBER = "2310990256";
 
     @Override
     public ProcessingResultResponse processInputData(List<String> rawDataInput) {
