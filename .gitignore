@@ -1,0 +1,68 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+*.jar
+*.war
+*.nar
+
+# Build
+build/
+dist/
+*.class
+*.o
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+*.classpath
+*.project
+.settings/
+.gradle/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.log
+*.tmp
+
+# Application
+.env
+.env.local
+.env.*.local
+*.pid
+
+# Documentation (Keep only README.md)
+DEPLOYMENT_GUIDE.md
+TESTING_GUIDE.md
+QUICK_REFERENCE.md
+PROJECT_STRUCTURE.md
+TEST_CASES_DOCUMENTATION.md
+SUBMISSION_GUIDE.md
+START_HERE.md
+PROJECT_FILES_REFERENCE.md
+
+# System files
+*.bak
+*.backup
+*.swp
+Procfile
+system.properties
+start.bat
+start.sh
