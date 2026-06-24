@@ -9,14 +9,18 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 @RestController
-@RequestMapping("/bfhl")
 @CrossOrigin(origins = "*")
 public class BajajDataController {
 
     @Autowired
     private DataCategoryService dataCategoryService;
 
-    @PostMapping
+    @GetMapping("/health")
+    public ResponseEntity<?> healthCheck() {
+        return ResponseEntity.ok(java.util.Collections.singletonMap("status", "API is running"));
+    }
+
+    @PostMapping("/bfhl")
     public ResponseEntity<ProcessingResultResponse> handleDataProcessing(
             @RequestBody DataProcessingRequest processingRequest) {
         
